@@ -1,0 +1,12 @@
+{
+  "name": "statistics-combinator-updated",
+  "version": "0.3.0",
+  "title": "Statistics Combinators Updated",
+  "author": "ShaneS15_",
+  "factorio_version": "2.1",
+  "description": "Outputs production, consumption, and surface pollution statistics to the circuit network.",
+  "dependencies": [
+    "base >= 2.0.7",
+    "? pycoalprocessing"
+  ]
+}

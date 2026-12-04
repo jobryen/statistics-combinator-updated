@@ -1,0 +1,14 @@
+{
+  "entity": [
+    ["production-combinator", "statistics-combinator"],
+    ["consumption-combinator", "statistics-combinator"]
+  ],
+  "item": [
+    ["production-combinator", "statistics-combinator"],
+    ["consumption-combinator", "statistics-combinator"]
+  ],
+  "recipe": [
+    ["production-combinator", "statistics-combinator"],
+    ["consumption-combinator", "statistics-combinator"]
+  ]
+}
